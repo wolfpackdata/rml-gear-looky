@@ -1,0 +1,9 @@
+# RML Gear Looky — site configuration. See docs/runbook.md.
+title: RML Gear Looky
+subtitle: Studio plugin reference
+source_dir: plugin_screenshot_raw   # one sub-folder per category; folder name = category name
+output_dir: dist                    # overridable with `--out DIR` or the GEARLOOKY_OUT env var
+image:
+  max_width: 1600                   # px - wider screenshots are downscaled, smaller ones left alone
+  format: webp                      # webp | png | original
+  quality: 85
