@@ -1,0 +1,29 @@
+name: Channel Strip
+blurb: Console channels in a box — filters, EQ and dynamics with a desk's colour.
+plugins:
+  - name: Brainworx bx_console Focusrite SC
+    maker: Brainworx
+    image: Brainworx Focusrite Channel SC Strip.png
+    tech:
+      - Focusrite Studio Console channel emulation
+      - EQ, compressor and expander/gate in one strip
+      - TMT channel-to-channel component variation
+      - Drive/gain stage for console colour
+    uses:
+      - Vocal — polished, forward channel sound
+      - Drums and bass tracking-style tone
+      - Add console weight across a mix
+      - Live keys — quick EQ + dynamics on one insert
+  - name: SSL Channel Strip
+    maker: ""
+    image: SSL Channel Strip.png
+    tech:
+      - SSL 4000-series style console channel
+      - 4-band EQ with HPF/LPF
+      - VCA compressor plus gate/expander
+      - Punchy, slightly aggressive colour
+    uses:
+      - Drums — snap and punch
+      - Vocal — cut-through presence
+      - Fast all-in-one channel processing
+      - Dance mixes — tight, forward elements

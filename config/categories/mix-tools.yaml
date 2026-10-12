@@ -1,0 +1,25 @@
+name: Mix Tools
+blurb: Problem solvers — gates, punch and low-end utilities for fast mix fixes.
+plugins:
+  - name: Brainworx bx_boom!
+    maker: Brainworx
+    image: Brainworx Boom.png
+    tech:
+      - One-knob kick drum low-end enhancer
+      - Mode switch for different boom character
+      - Simple, fast, low-CPU
+    uses:
+      - Kick punch and boom
+      - Dance / electronic kick weight
+      - Quick fixes on thin drum samples
+  - name: Sonnox Gate
+    maker: Sonnox
+    image: Sonnox Gate.png
+    tech:
+      - Noise gate / expander
+      - Sidechain filtering for accurate triggering
+      - Attack, hold, release and range controls
+    uses:
+      - Drum bleed cleanup (toms, snare)
+      - Tighten kick and percussion tails
+      - Noise removal on live sources

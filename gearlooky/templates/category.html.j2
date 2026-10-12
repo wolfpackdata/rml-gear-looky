@@ -1,0 +1,8 @@
+{% extends "base.html.j2" %}
+{% block title %}{{ current.name }} · {{ site.title }}{% endblock %}
+{% block content %}
+    <header class="category-header"><h1 class="category-header__title">{{ current.name }}</h1><span class="category-header__count">{{ current.count_label }}</span><p class="category-header__blurb">{{ current.blurb }}</p></header>
+{% for plugin in current.plugins %}
+{% include "_plugin.html.j2" %}
+{% endfor %}
+{% endblock %}

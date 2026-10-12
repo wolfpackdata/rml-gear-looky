@@ -1,2 +1,10 @@
 # Codex review evidence packs (wp-github-sop topic 08) - never committed
 .code-review-runs/
+
+# Build output and local env
+dist/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/

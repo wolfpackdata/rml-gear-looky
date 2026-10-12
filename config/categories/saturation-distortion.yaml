@@ -1,0 +1,70 @@
+name: Saturation & Distortion
+blurb: Harmonics and colour — from subtle tape warmth to full-on grit.
+plugins:
+  - name: Ableton Overdrive
+    maker: Ableton
+    image: Ableton Overdrive.png
+    tech:
+      - Band-pass filtered overdrive
+      - Drive, tone and dynamics controls
+      - Gritty, mid-focused distortion
+    uses:
+      - Bass and synth grit
+      - Live keys — overdriven organ/piano tones
+      - Drum crunch
+  - name: SPL TwinTube Processor
+    maker: SPL
+    image: Brainworx SPL Twin Tube Processor.png
+    tech:
+      - Tube-style saturation and harmonics in one unit
+      - Separate Saturation and Harmonics sections
+      - Selectable frequency focus for harmonics
+    uses:
+      - Add warmth
+      - Vocal presence and sparkle
+      - Drums and bass density
+  - name: FabFilter Saturn 2
+    maker: FabFilter
+    image: FabFilter Saturn 2.png
+    tech:
+      - Multiband saturation and distortion
+      - Wide style set — tube, tape, amp, transformer, FX
+      - Deep modulation, per-band dynamics
+    uses:
+      - Bass — controlled multiband drive
+      - Add warmth or aggressive grit
+      - Sound design for electronic production
+      - Mix-bus subtle tape colour
+  - name: The Oven Mastering Amp
+    maker: ""
+    image: The Oven Mastering Amp.png
+    tech:
+      - Mastering saturator / amplifier colour box
+      - Harmonic drive and tone shaping
+      - Gentle, analogue-style warmth
+    uses:
+      - Mastering — add density and warmth
+      - Mix-bus colour
+      - Thicken thin digital mixes
+  - name: UAD Studer A800
+    maker: Universal Audio
+    image: UAD Studer A800.png
+    tech:
+      - "Tape saturation: Studer A800 with tape formula / speed / bias controls"
+      - Multitrack tape machine colour, low-end bump
+      - Repro / sync / input monitoring paths
+    uses:
+      - Add warmth — tape glue on tracks or buses
+      - Drums — soft transient rounding
+      - Mix-bus analogue feel
+  - name: Vertigo VSM-3
+    maker: Vertigo Sound
+    image: Vertigo VSM-3.png
+    tech:
+      - Mix Satellite — harmonic generator
+      - Separate 2nd- and 3rd-harmonic generators
+      - Per-generator drive and blend
+    uses:
+      - Mix-bus density and depth
+      - Add warmth (2nd) or bite (3rd)
+      - Mastering — subtle harmonic polish

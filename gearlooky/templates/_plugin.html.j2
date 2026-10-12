@@ -1,0 +1,13 @@
+    <article class="plugin" id="{{ plugin.slug }}">
+      <figure class="plugin__figure"><img class="plugin__image" src="{{ plugin.asset }}" alt="{{ plugin.name }}" loading="lazy"{% if plugin.width %} width="{{ plugin.width }}" height="{{ plugin.height }}" style="max-width: min(100%, {{ (plugin.width * 2) | round | int }}px)"{% endif %}></figure>
+      <div class="plugin__details">
+        <h2 class="plugin__name">{{ plugin.name }}</h2>{% if plugin.maker %}<p class="plugin__maker">{{ plugin.maker }}</p>{% endif %}
+
+{% if plugin.tech %}
+        <h3 class="plugin__label">Tech</h3><ul class="plugin__list plugin__list--tech">{% for item in plugin.tech %}<li>{{ item }}</li>{% endfor %}</ul>
+{% endif %}
+{% if plugin.uses %}
+        <h3 class="plugin__label">Best for</h3><ul class="plugin__list plugin__list--uses">{% for item in plugin.uses %}<li>{{ item }}</li>{% endfor %}</ul>
+{% endif %}
+      </div>
+    </article>

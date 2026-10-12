@@ -1,0 +1,17 @@
+{% extends "base.html.j2" %}
+{% block content %}
+    <header class="hero"><img class="hero__mark" src="assets/rml-mark.svg" alt=""><h1 class="hero__title">{{ site.title }}</h1><p class="hero__subtitle">{{ site.subtitle }}</p></header>
+    <section class="toc">
+{% for cat in categories %}
+      <a class="toc__card" href="{{ cat.slug }}.html">
+        <h2 class="toc__name">{{ cat.name }}</h2><span class="toc__count">{{ cat.count_label }}</span>
+        <p class="toc__blurb">{{ cat.blurb }}</p>
+        <div class="toc__thumbs">
+{% for plugin in cat.plugins[:4] %}
+          <img class="toc__thumb" src="{{ plugin.asset }}" alt="" loading="lazy">
+{% endfor %}
+        </div>
+      </a>
+{% endfor %}
+    </section>
+{% endblock %}

@@ -1,0 +1,38 @@
+name: Reverb
+blurb: Space and depth — from tight rooms to huge, modulated tails.
+plugins:
+  - name: Dawn Alchemy Reverb
+    maker: ""
+    image: Dawn Alchemy Reverb .png
+    tech:
+      - Algorithmic reverb
+      - Modulation for movement in the tail
+      - Creative, atmospheric character
+    uses:
+      - Pads and synths — lush space
+      - Ambient and transition FX
+      - Vocal sends for atmosphere
+  - name: FabFilter Pro-R
+    maker: FabFilter
+    image: FabFilter Pro-R.png
+    tech:
+      - Algorithmic reverb, musical controls
+      - Decay rate EQ and post EQ
+      - Space, distance and character controls
+      - Clean, natural, uncoloured tail
+    uses:
+      - Vocal — natural, polished space
+      - Mix-wide shared reverb send
+      - Precise decay shaping per frequency
+  - name: Valhalla Room
+    maker: Valhalla DSP
+    image: Valhalla Room.png
+    tech:
+      - Algorithmic room/hall reverb
+      - Separate early and late reflection sections
+      - Multiple reverb modes, modulation
+      - Efficient, low-CPU
+    uses:
+      - Drums — room realism
+      - Vocal and instrument depth
+      - Short ambience to glue a mix

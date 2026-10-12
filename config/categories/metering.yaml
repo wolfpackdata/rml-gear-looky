@@ -1,0 +1,36 @@
+name: Metering
+blurb: Measure before you trust your ears — loudness, peaks and spectrum.
+plugins:
+  - name: BlueCat FreqAnalyst Pro
+    maker: Blue Cat Audio
+    image: BlueCat FreqAnalyst Pro.png
+    tech:
+      - Real-time spectrum analyser
+      - Multi-track comparison across instances
+      - Adjustable resolution and smoothing
+    uses:
+      - Masking checks between tracks
+      - Reference-track tonal comparison
+      - Low-end balance in dance mixes
+  - name: DP Meter
+    maker: ""
+    image: DP Meter.png
+    tech:
+      - Level and loudness meter
+      - Peak, RMS and loudness readouts
+      - Lightweight, always-on insert
+    uses:
+      - Gain staging
+      - Loudness targeting on the master
+      - Quick level sanity checks
+  - name: Youlean Loudness Meter
+    maker: Youlean
+    image: YouLean Loudness Meter.png
+    tech:
+      - LUFS momentary / short-term / integrated
+      - True peak and loudness range
+      - Loudness history graph, platform presets
+    uses:
+      - Mastering — streaming loudness targets
+      - True-peak compliance checks
+      - Comparing masters to references
