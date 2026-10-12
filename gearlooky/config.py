@@ -51,6 +51,8 @@ class Plugin:
     tech: list[str]
     uses: list[str]
     stub: bool = False
+    width: int = 0   # output image size, filled by the build after the image pipeline runs
+    height: int = 0
 
 
 @dataclass

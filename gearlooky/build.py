@@ -10,7 +10,7 @@ from pathlib import Path
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from gearlooky.config import Site
-from gearlooky.images import convert
+from gearlooky.images import convert, image_size
 
 PACKAGE_DIR = Path(__file__).parent
 STATIC_DIR = PACKAGE_DIR / "static"
@@ -71,10 +71,12 @@ def render_pages(site: Site, out_dir: Path, result: BuildResult) -> None:
 def process_images(site: Site, out_dir: Path, result: BuildResult) -> None:
     for cat in site.categories:
         for plugin in cat.plugins:
-            if convert(plugin.source, out_dir / plugin.asset, site.image):
+            dest = out_dir / plugin.asset
+            if convert(plugin.source, dest, site.image):
                 result.converted += 1
             else:
                 result.skipped += 1
+            plugin.width, plugin.height = image_size(dest)
 
 
 def build(site: Site, out: str | None = None, clean: bool = False) -> BuildResult:

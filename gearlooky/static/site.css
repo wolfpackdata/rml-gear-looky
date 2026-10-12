@@ -295,10 +295,16 @@ button {
 }
 
 .plugin__image {
+  /* Fill the 67% column, but never blow a small device up past 2x its
+     natural width (inline max-width from the build) or past the viewport height. */
+  display: block;
   width: 100%;
+  max-width: 100%;
   height: auto;
+  max-height: 80vh;
+  object-fit: contain;
+  object-position: left top;
   border-radius: var(--radius-panel);
-  background: var(--bg-panel);
 }
 
 .plugin__details {
@@ -344,6 +350,17 @@ button {
   .plugin {
     grid-template-columns: 1fr;
     gap: var(--space-4);
+  }
+}
+
+/* Narrow windows: the open drawer overlays the content instead of crushing it;
+   the content only reserves the rail. */
+@media (max-width: 700px) {
+  body {
+    --drawer-offset: var(--drawer-rail);
+  }
+  .drawer[data-state="open"] {
+    box-shadow: var(--shadow-popover);
   }
 }
 

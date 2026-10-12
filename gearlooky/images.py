@@ -29,6 +29,12 @@ def _resized(img: Image.Image, max_width: int) -> Image.Image:
     return img.resize((max_width, height), Image.Resampling.LANCZOS)
 
 
+def image_size(path: Path) -> tuple[int, int]:
+    """Pixel size of a written image (header read only)."""
+    with Image.open(path) as img:
+        return img.width, img.height
+
+
 def convert(src: Path, dest: Path, settings: ImageSettings) -> bool:
     """Write `dest` from `src`. Returns False if skipped because the output is up to date."""
     if is_fresh(src, dest):
