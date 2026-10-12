@@ -1,0 +1,144 @@
+name: Compressors & Limiters
+blurb: Dynamics — from transparent peak control to full-colour vintage squash.
+plugins:
+  - name: Ableton Compressor
+    maker: Ableton
+    image: Ableton Compressor.png
+    tech:
+      - Digital, Peak / RMS / Expand modes
+      - Feed-forward or feedback topology
+      - Look-ahead, sidechain input with EQ
+      - Clean, uncoloured response
+    uses:
+      - Sidechain pumping — kick-triggered ducking
+      - General track levelling
+      - Low-CPU utility dynamics in Live
+  - name: Ableton Glue Compressor
+    maker: Ableton
+    image: Ableton Glue Compressor.png
+    tech:
+      - SSL-style VCA bus compressor model
+      - Ratios 2/4/10, stepped attack, auto release
+      - Soft clip, range and dry/wet
+    uses:
+      - Mix-bus glue
+      - Drum bus smash (parallel via dry/wet)
+      - Dance groups — cohesive, punchy subgroups
+  - name: Black Rooster VLA-3A
+    maker: Black Rooster Audio
+    image: Black Rooster VLA-3A.png
+    tech:
+      - Optical (LA-3A style) — program-dependent, slow-ish release
+      - Simple gain / peak reduction controls
+      - Smooth, mid-forward colour
+    uses:
+      - Vocal levelling
+      - Bass and guitar smoothing
+      - Gentle bus control without pumping
+  - name: BlueCat Dynamics
+    maker: Blue Cat Audio
+    image: BlueCat Dynamics Compressor.png
+    tech:
+      - Digital multi-purpose dynamics processor
+      - Compression, limiting, expansion and gating
+      - Sidechain options and detailed metering
+      - Clean, uncoloured response
+    uses:
+      - Transparent level control
+      - Gating / expansion on noisy sources
+      - Visual learning of dynamics behaviour
+  - name: Elysia mpressor
+    maker: Elysia
+    image: Elysia mpressor.png
+    tech:
+      - Class-A discrete compressor model
+      - Anti-Log negative ratios, Auto Fast, GR limiter
+      - Niveau tilt filter for tone
+      - Aggressive, characterful colour
+    uses:
+      - Drum bus smash (parallel)
+      - Creative pumping and transient flipping
+      - Electronic drums — attitude and punch
+  - name: FabFilter Pro-C 2
+    maker: FabFilter
+    image: FabFilter Pro-C 2.png
+    tech:
+      - Digital, 8 styles (Clean, Classic, Opto, Vocal, Mastering, Bus, Punch, Pumping)
+      - Look-ahead, oversampling, external sidechain with EQ, mid/side
+      - Detailed gain-reduction display
+    uses:
+      - Transparent vocal and bus control
+      - Surgical, visual gain-reduction work
+      - Sidechain ducking for dance mixes
+  - name: OTT
+    maker: Xfer Records
+    image: OTT.png
+    tech:
+      - Free 3-band upward/downward multiband compressor
+      - Based on Ableton Multiband Dynamics OTT preset
+      - Depth, time, upward/downward amounts
+      - Hyped, in-your-face colour
+    uses:
+      - EDM synths and bass — aggressive sheen
+      - Bring up tails and detail
+      - Parallel drum excitement (low depth)
+      - Sound design — instant energy
+  - name: SSL Bus Compressor
+    maker: ""
+    image: SSL Bus Comprerssor.png
+    tech:
+      - VCA bus compressor, 2/4/10 ratio, auto-release
+      - SSL G-series console bus style
+      - Fast, punchy, glue-oriented colour
+    uses:
+      - Mix-bus glue
+      - Drum bus punch
+      - Mastering — gentle 1–2 dB cohesion
+  - name: Shadow Hills Mastering Compressor
+    maker: Shadow Hills Industries
+    image: Shadow Hills Mastering Compressor.png
+    tech:
+      - Optical and discrete VCA stages in series
+      - Selectable output transformers (Nickel / Iron / Steel)
+      - Stereo or dual-mono operation
+      - Rich, weighty mastering colour
+    uses:
+      - Mastering — glue with colour
+      - Mix-bus density and weight
+      - Stem / subgroup polish
+  - name: Sonnox Oxford Limiter
+    maker: Sonnox
+    image: Sonnox Oxford Limiter.png
+    tech:
+      - Look-ahead brickwall limiter
+      - Enhance control for added loudness and density
+      - True-peak aware output, built-in dither
+    uses:
+      - Mastering limiter — transparent loudness
+      - Mix-bus peak catching
+      - Final-stage loudness for streaming / club
+  - name: UAD Empirical Labs Distressor
+    maker: Universal Audio
+    image: UAD Empirical Labs Distressor.png
+    tech:
+      - Empirical Labs EL8 Distressor emulation
+      - Ratios from gentle to Nuke brickwall
+      - Distortion modes and British mode
+      - Detector high-pass for sidechain
+    uses:
+      - Drum room smash (parallel)
+      - Vocal — aggressive, upfront control
+      - Bass — grit and consistency
+      - Add harmonic character
+  - name: UAD Fairchild 670
+    maker: Universal Audio
+    image: UAD Fairchild 670 Compressor.png
+    tech:
+      - Variable-mu tube, two-channel, lateral/vertical modes
+      - Six selectable time constants
+      - Thick, warm, program-dependent compression
+    uses:
+      - Mix-bus warmth and glue
+      - Vocal — vintage smoothness
+      - Drum bus thickening
+      - Mastering colour (lateral/vertical as mid/side)

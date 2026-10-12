@@ -187,7 +187,8 @@ flyout. The RML mark is `setmaster3/docs/design/brand/rml-mark.svg`, copied into
 | Folder with no category YAML | error (`scaffold` creates it) |
 | Plugin `image` missing on disk | error |
 | Image on disk with no plugin entry | warning + rendered as a stub with no bullets (`scaffold` adds the entry) |
-| Duplicate plugin name / slug in a category | error |
+| Duplicate plugin name in a category | error |
+| Two names that reduce to the same slug | warning; the second gets a `-2` suffix |
 | `tech` or `uses` empty | warning |
 | Unsupported image extension (not png/jpg/jpeg/webp) | warning, file ignored |
 
@@ -211,4 +212,5 @@ flyout. The RML mark is `setmaster3/docs/design/brand/rml-mark.svg`, copied into
 - **D-006** Flat `dist/` (category pages beside `index.html`) so relative links are identical on every page.
 - **D-007** Flyout is CSS-driven (`:hover` / `:focus-within`); JS only persists collapse state — keeps the site working with JS disabled except for remembering the drawer.
 - **D-008** CI workflow deferred to a follow-up issue — adding CI is a risk-tiered change that needs the AI-review stage, which would block this delivery.
+- **D-010** `check`/`build` take `--config`, `scaffold` takes `--dry-run`, relative `--out` resolves from the repo root, and `--clean` refuses to delete a folder containing the repo, the config, or the source images — guard rails the dev added; documented here so the runbook stays true.
 - **D-009** The Notion RML Tasks DB has no `AI Done` status; tasks Claude finishes are left at `In progress` with a completion comment rather than set to `Done`, which the SOP reserves for Ry.

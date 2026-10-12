@@ -1,0 +1,109 @@
+name: EQ & Filter
+blurb: Tone shaping — surgical digital cuts to musical analog boosts and creative filters.
+plugins:
+  - name: Brainworx Cleansweep Pro
+    maker: Brainworx
+    image: Brainworx Cleansweep Pro.png
+    tech:
+      - High-pass and low-pass filter tool
+      - Variable slopes with resonance shaping
+      - Clean, filter-focused design
+    uses:
+      - Low-end cleanup (HPF on non-bass tracks)
+      - Top-end taming on harsh sources
+      - Filter sweeps and build-ups
+  - name: Brainworx bx_digital V3
+    maker: Brainworx
+    image: Brainworx Digital V3 Mastering Mid-Side EQ.png
+    tech:
+      - Mid/side mastering EQ
+      - Dynamic EQ bands, de-esser
+      - Mono-Maker for low end, stereo width control
+      - Bass and presence shifters
+    uses:
+      - Mastering — mid/side tonal balance
+      - Low-end mono check and fix
+      - Widen or narrow the stereo image
+      - De-harsh / resonance control
+  - name: FabFilter Pro-Q 3
+    maker: FabFilter
+    image: FabFilter Pro-Q 3.png
+    tech:
+      - Linear-phase option, dynamic EQ, mid/side
+      - Zero latency / natural phase / linear phase modes
+      - Spectrum analyser with collision detection
+      - Up to 24 bands, wide filter-shape set
+    uses:
+      - Surgical correction
+      - De-harsh / resonance control (dynamic bands)
+      - Masking fixes between kick and bass
+      - Mastering EQ — transparent moves
+  - name: FabFilter Volcano 3
+    maker: FabFilter
+    image: FabFilter Volcano 3.png
+    tech:
+      - Multimode filter effect with character drive
+      - Flexible modulation (LFOs, envelopes, MIDI)
+      - Stereo and mid/side filter routing
+    uses:
+      - Filter sweeps and build-ups
+      - Rhythmic, tempo-synced filter movement
+      - Synth and pad animation
+      - Live keys — expressive filtering
+  - name: Maag EQ4 M/S
+    maker: Maag Audio
+    image: Maag EQ4 MS.png
+    tech:
+      - Mid/side version of the EQ4
+      - Independent Air Band per mid and side
+      - Six fixed-frequency bands per channel
+    uses:
+      - Mastering — air on the sides only
+      - Widening via side-channel lift
+      - Mix-bus open-up without harshness
+  - name: Maag EQ4
+    maker: Maag Audio
+    image: Maag EQ4.png
+    tech:
+      - Six fixed-frequency bands
+      - Signature Air Band for high-end lift
+      - Very low phase smear, open sound
+    uses:
+      - Add air — vocals and mix bus
+      - Mastering top-end sheen
+      - Broad, musical tonal moves
+  - name: UAD Manley Massive Passive EQ
+    maker: Universal Audio
+    image: UAD Manley Massive Passive EQ.png
+    tech:
+      - Passive tube EQ, four parallel bands
+      - Each band switchable shelf or bell
+      - High-pass and low-pass filters
+      - Smooth, rich, wide-Q colour
+    uses:
+      - Add warmth and weight
+      - Vocal and mix-bus tone sculpting
+      - Broad musical boosts
+  - name: UAD Manley Massive Passive MST
+    maker: Universal Audio
+    image: UAD Manley Massive Passive MST.png
+    tech:
+      - Mastering version of the Massive Passive
+      - Stepped controls for repeatable recall
+      - Passive tube EQ, four bands plus filters
+    uses:
+      - Mastering EQ — musical, repeatable moves
+      - Mix-bus tonal balance
+      - Stem mastering
+  - name: UAD Pultec EQ Family
+    maker: Universal Audio
+    image: UAD Pultec EQ Family.png
+    tech:
+      - Pultec passive tube EQs (EQP-1A, MEQ-5, HLF-3C)
+      - Simultaneous low boost/cut trick
+      - Broad, forgiving curves, tube output colour
+    uses:
+      - Kick and bass low-end weight
+      - Add air and sheen on top
+      - Mix-bus and mastering warmth
+      - Vocal — smooth presence

@@ -1,0 +1,48 @@
+name: FX
+blurb: Delay, echo and performance effects — space, movement and creative mangling.
+plugins:
+  - name: Egoist
+    maker: Sugar Bytes
+    image: Egoist.png
+    tech:
+      - Loop slicer / groovebox-style performance FX
+      - Step-sequenced slice playback
+      - Built-in effects and beat resequencing
+    uses:
+      - Beat chopping and stutter edits
+      - Live performance remixing
+      - Dance / electronic — groove variations
+  - name: The Sauce Vocal FX Unit
+    maker: ""
+    image: The Sauce Vocal FX Unit.png
+    tech:
+      - All-in-one vocal effects chain
+      - Doubler, delay, reverb and pitch-style FX
+      - Fast macro-style controls
+    uses:
+      - Vocal doubling / widening
+      - Quick vocal ear-candy
+      - Hooks and ad-libs — instant space
+  - name: UAD Galaxy Tape Echo
+    maker: Universal Audio
+    image: UAD Galaxy Tape Echo.png
+    tech:
+      - Roland RE-201 Space Echo emulation
+      - Multi-head tape echo plus spring reverb
+      - Tape wow, flutter and self-oscillation
+    uses:
+      - Dub and dub-techno echoes
+      - Warm, degrading vocal throws
+      - Live keys — vintage echo character
+      - Feedback swells and transitions
+  - name: FabFilter Timeless 3
+    maker: FabFilter
+    image: fabfilter-timeless-3-delay-tutorial.jpg
+    tech:
+      - Tape-style stereo delay with filters
+      - Deep modulation (LFOs, envelopes, MIDI)
+      - Tempo sync, ping-pong, character drive
+    uses:
+      - Vocal throws and slap delays
+      - Tempo-synced dance delays
+      - Creative modulated echoes for synths

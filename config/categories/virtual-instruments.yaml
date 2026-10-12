@@ -1,0 +1,473 @@
+name: Virtual Instruments
+blurb: Synths, keys, organs, samplers and drum machines — vintage hardware recreations to modern hybrid engines.
+plugins:
+  - name: Madrona Labs Aalto
+    maker: Madrona Labs
+    image: Aalto Synth.png
+    tech:
+      - Semi-modular, West Coast / Buchla-inspired synth
+      - Complex oscillator with waveshaping and FM
+      - Low-pass gate, patch-cord modulation routing
+      - Built-in step sequencer
+    uses:
+      - Bubbling, organic sequences
+      - Plucky low-pass-gate percussion
+      - Experimental textures and sound design
+      - Evolving ambient beds
+  - name: Arturia ARP 2600 V3
+    maker: Arturia
+    image: Arturia ARP 2600 V3.png
+    tech:
+      - Modelled ARP 2600 semi-modular synth
+      - 3 VCOs, resonant filter, patch-cord routing
+      - Normalled signal path, plays without patching
+      - Built-in spring reverb and sequencer
+    uses:
+      - Fat mono basses and leads
+      - Sci-fi FX and sound design
+      - Percussive blips and zaps
+      - Learning modular patching
+  - name: Arturia Analog Lab V
+    maker: Arturia
+    image: Arturia Analog Lab V.png
+    tech:
+      - Preset front end for V Collection engines
+      - Thousands of curated presets, tag-based browser
+      - Macro controls per preset
+      - Split/layer multis for live rigs
+    uses:
+      - Fast preset auditioning while writing
+      - Live keyboard rig with splits and layers
+      - Instant vintage keys, pads, leads
+      - Song sketching without deep editing
+  - name: Arturia Augmented STRINGS
+    maker: Arturia
+    image: Arturia Augmented STRINGS.png
+    tech:
+      - Hybrid engine — sampled strings plus synthesis layer
+      - Two layers blended with a Morph macro
+      - Built-in modulation and effects
+    uses:
+      - Cinematic string textures
+      - Evolving hybrid pads
+      - Emotional breakdowns
+      - Modern pop and electronic string beds
+  - name: Arturia Augmented VOICES
+    maker: Arturia
+    image: Arturia Augmented VOICES.png
+    tech:
+      - Hybrid engine — sampled choirs/vocals plus synthesis
+      - Two layers blended with a Morph macro
+      - Built-in modulation and effects
+    uses:
+      - Ethereal vocal pads
+      - Choir swells and drops
+      - Cinematic atmospheres
+      - Vocal-style textures without a singer
+  - name: Arturia B-3 V2
+    maker: Arturia
+    image: Arturia B-3 V2.png
+    tech:
+      - Modelled Hammond B-3 tonewheel organ
+      - Drawbars, percussion, vibrato/chorus scanner
+      - Rotary speaker (Leslie-style) simulation
+      - Extra amp and effects section
+    uses:
+      - Gospel and soul organ
+      - Rock and funk comping
+      - House organ stabs
+      - Live keys with rotary speed swells
+  - name: Arturia Buchla Easel V
+    maker: Arturia
+    image: Arturia Buchla Easel V.png
+    tech:
+      - Modelled Buchla Music Easel (West Coast)
+      - Complex oscillator, low-pass gates
+      - Built-in sequencer and patchable modulation
+      - Extra modulation sources beyond the original
+    uses:
+      - Plucky, organic West Coast tones
+      - Generative sequences
+      - Experimental and ambient sound design
+  - name: Arturia CMI V
+    maker: Arturia
+    image: Arturia CMI V.png
+    tech:
+      - Recreation of the Fairlight CMI sampling workstation
+      - Lo-fi vintage sampling plus additive/resynthesis
+      - Built-in pattern sequencing
+      - Sample import
+    uses:
+      - 80s sampled stabs and orchestra hits
+      - Lo-fi digital character
+      - Retro pop textures
+      - Creative resampling
+  - name: Arturia CS-80 V4
+    maker: Arturia
+    image: Arturia CS-80 V4.png
+    tech:
+      - Modelled Yamaha CS-80 analog polysynth
+      - Dual-layer voice architecture
+      - Ribbon controller, polyphonic aftertouch support
+      - Highpass and lowpass filters per layer
+    uses:
+      - Blade Runner-style brass and pads
+      - Expressive, aftertouch-driven leads
+      - Lush cinematic swells
+      - 80s synth-pop
+  - name: Arturia CZ V
+    maker: Arturia
+    image: Arturia CZ V.png
+    tech:
+      - Recreation of Casio CZ series
+      - Phase distortion synthesis
+      - Multi-stage envelopes
+      - Added modern modulation and effects
+    uses:
+      - Crisp digital basses
+      - Bright 80s leads and bells
+      - Resonant-sweep digital tones
+      - Synthwave and lo-fi patches
+  - name: Arturia Clavinet V
+    maker: Arturia
+    image: Arturia Clavinet V.png
+    tech:
+      - Physically modelled Hohner Clavinet
+      - Pickup selection and tone switches
+      - Built-in amp and effects (wah, phaser and more)
+    uses:
+      - Funk clav riffs
+      - Percussive rhythm comping
+      - Disco and nu-funk grooves
+      - Live keys parts
+  - name: Arturia DX7 V
+    maker: Arturia
+    image: Arturia DX7.png
+    tech:
+      - Recreation of Yamaha DX7
+      - 6-operator FM, 32 algorithms
+      - Imports original DX7 SysEx patches
+      - Extended modulation, waveforms and effects
+    uses:
+      - 80s electric piano
+      - Glassy bells and mallets
+      - Slap and FM basses
+      - City pop and synthwave
+  - name: Arturia Emulator II V
+    maker: Arturia
+    image: Arturia Emulator II V.png
+    tech:
+      - Recreation of E-mu Emulator II sampler
+      - Gritty vintage 8-bit sample character
+      - Classic factory library plus sample import
+    uses:
+      - 80s choirs, strings and flutes
+      - Lo-fi sampled textures
+      - Retro pop and new wave
+      - Character resampling
+  - name: Arturia Farfisa V
+    maker: Arturia
+    image: Arturia Farfisa V.png
+    tech:
+      - Modelled Farfisa transistor combo organ
+      - Tab-switch voicings, vibrato
+      - Extra effects section
+    uses:
+      - 60s garage and surf organ
+      - Reedy, cutting lead lines
+      - Indie and retro rock
+      - Quirky live keys parts
+  - name: Arturia Jun-6 V
+    maker: Arturia
+    image: Arturia Jun-6 V.png
+    tech:
+      - Analog-modelled Roland Juno-6 polysynth
+      - Single DCO with sub-oscillator and noise
+      - Signature Juno chorus, arpeggiator
+      - Added modulation and effects
+    uses:
+      - Warm chorused pads
+      - Classic house chords
+      - 80s arps
+      - Simple, punchy basses
+  - name: Arturia Jup-8 V
+    maker: Arturia
+    image: Arturia Jup-8.png
+    tech:
+      - Analog-modelled Roland Jupiter-8 polysynth
+      - 2 VCOs per voice, 12/24 dB resonant filter
+      - Split/dual layering, arpeggiator
+      - Added sequencer, modulation and effects
+    uses:
+      - Lush pads
+      - 80s brass stabs
+      - Big poly leads
+      - Synth-pop and synthwave
+  - name: Arturia Korg MS-20 V
+    maker: Arturia
+    image: Arturia Korg MS-20 V.png
+    tech:
+      - Modelled Korg MS-20 semi-modular synth
+      - 2 VCOs, aggressive highpass and lowpass filters
+      - Patch panel for routing
+    uses:
+      - Screaming acid leads
+      - Gritty, distorted basses
+      - Industrial and techno sound design
+      - Squelchy filter sweeps
+  - name: Arturia Matrix-12 V2
+    maker: Arturia
+    image: Arturia Matrix-12 V2.png
+    tech:
+      - Modelled Oberheim Matrix-12 polysynth
+      - Multimode filter with many filter modes
+      - Deep modulation matrix
+      - Multitimbral layering
+    uses:
+      - Rich evolving pads
+      - Thick brass and poly stabs
+      - Complex modulated textures
+      - Cinematic layers
+  - name: Arturia Mellotron V
+    maker: Arturia
+    image: Arturia Mellotron V.png
+    tech:
+      - Recreation of the Mellotron tape-replay keyboard
+      - Classic tape banks — strings, flutes, choirs
+      - Tape-style pitch and wobble character
+    uses:
+      - Psychedelic flutes and strings
+      - Vintage prog and indie textures
+      - Lo-fi pads
+      - Retro choir parts
+  - name: Arturia Mini V3
+    maker: Arturia
+    image: Arturia Mini V3.png
+    tech:
+      - Analog-modelled Moog Minimoog Model D
+      - 3 VCOs, resonant 24 dB ladder filter
+      - Monophonic with optional polyphony
+      - Added modulation, arpeggiator and effects
+    uses:
+      - Fat mono basslines
+      - Classic soaring leads
+      - Funk and G-funk leads
+      - Punchy live solos
+  - name: Arturia Modular V3
+    maker: Arturia
+    image: Arturia Modular V3.png
+    tech:
+      - Recreation of Moog modular systems
+      - Fully patchable oscillators, filters, envelopes
+      - Ladder filters and analog-style sequencer
+    uses:
+      - Deep custom patching
+      - Berlin-school sequences
+      - Huge bass and lead stacks
+      - Experimental sound design
+  - name: Arturia OP-Xa V
+    maker: Arturia
+    image: Arturia OP-Xa V.png
+    tech:
+      - Analog-modelled Oberheim OB-Xa polysynth
+      - 2 VCOs per voice, 12/24 dB filter
+      - Split/layer modes
+      - Added modulation and effects
+    uses:
+      - Huge 80s brass stabs
+      - Wide poly pads
+      - Anthemic synth chords
+      - Live split-keyboard parts
+  - name: Arturia Prophet-5 V
+    maker: Arturia
+    image: Arturia Prophet-5 V.png
+    tech:
+      - Analog-modelled Sequential Prophet-5
+      - 2 VCOs per voice, Poly-Mod section
+      - Includes Prophet-VS vector synth engine
+      - Hybrid layering of both engines
+    uses:
+      - Classic poly pads and keys
+      - Poly-Mod metallic and sync leads
+      - 80s pop and new wave
+      - Vector-synthesis evolving textures
+  - name: Arturia SEM V
+    maker: Arturia
+    image: Arturia SEM V.png
+    tech:
+      - Analog-modelled Oberheim SEM
+      - 2 VCOs, 12 dB state-variable multimode filter
+      - Expandable to polyphonic voice programmer
+    uses:
+      - Round, fat basses
+      - Brassy leads
+      - Notch and bandpass filter tones
+      - Warm analog poly patches
+  - name: Arturia SQ80 V
+    maker: Arturia
+    image: Arturia SQ80.png
+    tech:
+      - Recreation of Ensoniq SQ-80
+      - Hybrid digital waveforms through analog-style filters
+      - Multi-stage envelopes, extended modulation
+    uses:
+      - Gritty late-80s digital tones
+      - Hybrid bells and basses
+      - Retro house and techno
+      - Character pads
+  - name: Arturia Solina V2
+    maker: Arturia
+    image: Arturia Solina V2.png
+    tech:
+      - Modelled ARP Solina String Ensemble
+      - Signature ensemble chorus
+      - Added synth section and effects
+    uses:
+      - Disco and funk string pads
+      - 70s/80s string machine washes
+      - Warm chorused backgrounds
+      - Retro electronic textures
+  - name: Arturia Stage-73 V
+    maker: Arturia
+    image: Arturia Stage-73.png
+    tech:
+      - Physically modelled Rhodes electric piano
+      - Stage and Suitcase models
+      - Tremolo, amp and effects
+    uses:
+      - Soulful Rhodes chords
+      - Neo-soul and jazz comping
+      - Deep house keys
+      - Expressive live keys
+  - name: Arturia Synclavier V
+    maker: Arturia
+    image: Arturia Synclavier.png
+    tech:
+      - Recreation of the New England Digital Synclavier
+      - FM and additive synthesis
+      - Timbre-frame morphing for evolving sounds
+    uses:
+      - Shimmering digital bells
+      - Evolving 80s textures
+      - Clean FM keys and leads
+      - Cinematic sound design
+  - name: Arturia Synthi V
+    maker: Arturia
+    image: Arturia Synthi.png
+    tech:
+      - Modelled EMS Synthi AKS
+      - Pin-matrix patching
+      - 3 oscillators, filter, spring reverb
+      - Joystick control, sequencer
+    uses:
+      - Experimental and sci-fi FX
+      - Krautrock and psych textures
+      - Weird modulated drones
+      - Sound design
+  - name: Arturia VOX Continental V
+    maker: Arturia
+    image: Arturia VOX Continental.png
+    tech:
+      - Modelled VOX Continental combo organ
+      - Drawbar-style voicing controls
+      - Added effects section
+    uses:
+      - 60s British Invasion organ
+      - Ska and garage rock
+      - Bright, cutting organ leads
+      - Retro live keys
+  - name: Arturia Vocoder V
+    maker: Arturia
+    image: Arturia Vocoder V.png
+    tech:
+      - Classic analog-style multi-band vocoder
+      - Built-in carrier synth and sampler
+      - Live audio input or sample modulator
+    uses:
+      - Robot vocals
+      - Talking-synth leads
+      - Vocoded chords and pads
+      - Live vocoder performance
+  - name: Arturia Wurli V2
+    maker: Arturia
+    image: Arturia Wurli V2.png
+    tech:
+      - Physically modelled Wurlitzer electric piano
+      - Tremolo, amp and effects
+    uses:
+      - Gritty soul and pop keys
+      - Lo-fi and indie chords
+      - Bluesy comping
+      - Live keys with bark and tremolo
+  - name: EKS Kick Synth
+    maker: ""
+    image: EKS Kick Synth.png
+    tech:
+      - Kick drum synthesizer
+      - Pitch envelope for body and punch
+      - Click/attack and body layers
+    uses:
+      - Custom dance kicks
+      - Tuned 808-style subs
+      - Techno and house kick design
+  - name: Reason Dr. Rex Loop Player
+    maker: Reason Studios
+    image: Reason Dr. Rex Loop Player.png
+    tech:
+      - REX-file loop player
+      - Sliced loops auto-sync to tempo
+      - Per-slice pitch, pan and level
+      - Slices playable from MIDI
+    uses:
+      - Tempo-locked breakbeats
+      - Re-sequencing drum loops
+      - Breaks for DnB and jungle
+      - Quick groove sketching
+  - name: Reason Europa
+    maker: Reason Studios
+    image: Reason Europa.png
+    tech:
+      - Wavetable and spectral synthesizer
+      - 3 oscillator engines with spectral filter
+      - Deep modulation and built-in effects
+    uses:
+      - Modern EDM leads
+      - Evolving wavetable pads
+      - Aggressive basses
+      - Sound design
+  - name: Reason ReDrum
+    maker: Reason Studios
+    image: Reason ReDrum.png
+    tech:
+      - Sample-based drum machine
+      - 10 drum channels with per-channel controls
+      - Built-in pattern step sequencer
+    uses:
+      - Classic step-programmed beats
+      - Layering one-shot samples
+      - Hip-hop and electronic drums
+      - Quick beat sketching
+  - name: Reason Thor
+    maker: Reason Studios
+    image: Reason Thor.png
+    tech:
+      - Polysonic semi-modular synthesizer
+      - Multiple oscillator types — analog, wavetable, FM, phase mod
+      - Multiple filter types, deep modulation matrix
+      - Built-in step sequencer
+    uses:
+      - Versatile basses and leads
+      - Sequenced arps
+      - Complex modulated pads
+      - Sound design
+  - name: Reason Monotone
+    maker: Reason Studios
+    image: Reason monotone.png
+    tech:
+      - Monophonic bass synthesizer
+      - Multiple oscillators with resonant filter
+      - Simple, fast front panel
+    uses:
+      - Mono basslines
+      - Acid-style lines
+      - Quick bass sketching

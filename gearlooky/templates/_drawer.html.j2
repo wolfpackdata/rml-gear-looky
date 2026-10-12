@@ -1,0 +1,18 @@
+  <aside class="drawer" id="drawer" data-state="open">
+    <button class="drawer__toggle" type="button" aria-controls="drawer" aria-expanded="true" aria-label="Collapse navigation"><span aria-hidden="true">&#x203A;</span></button>
+    <nav class="drawer__nav">
+      <a class="drawer__home" href="index.html">Home</a>
+      <ul class="drawer__categories">
+{% for cat in categories %}
+        <li class="drawer__category{% if current and current.slug == cat.slug %} drawer__category--current{% endif %}">
+          <a class="drawer__category-link" href="{{ cat.slug }}.html">{{ cat.name }}</a>
+          <ul class="drawer__flyout">
+{% for plugin in cat.plugins %}
+            <li><a class="drawer__plugin-link" href="{{ cat.slug }}.html#{{ plugin.slug }}">{{ plugin.name }}</a></li>
+{% endfor %}
+          </ul>
+        </li>
+{% endfor %}
+      </ul>
+    </nav>
+  </aside>

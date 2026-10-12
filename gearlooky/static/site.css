@@ -1,0 +1,520 @@
+/*
+ * RML Gear Looky — site styles.
+ * Visual language from setmaster/frontend/src/styles (tokens.css, base.css,
+ * shell.css): dark Native Instruments / Traktor-derived theme, dark only.
+ * Targets the DOM contract in docs/plan.md §4.3. No webfonts — runs from file://.
+ */
+
+/* ==== Tokens (verbatim from setmaster tokens.css, plus site metrics) ==== */
+:root {
+  color-scheme: dark;
+
+  /* Surfaces */
+  --bg-app: #0a0a0a;
+  --bg-panel: #141414;
+  --bg-row: #1a1a1a;
+  --bg-row-alt: #151515;
+  --bg-row-hover: #232323;
+  --bg-selected: #2a4a7f;
+  --bg-input: #101010;
+  --bg-popover: #1e1e1e;
+  --border-subtle: #2a2a2a;
+
+  /* Text */
+  --text-primary: #e6e6e6;
+  --text-secondary: #9c9c9c;
+  --text-muted: #5e5e5e;
+
+  /* NI accents */
+  --accent-orange: #ff6a00;
+  --accent-blue: #3d7bfd;
+
+  /* Brand accents */
+  --brand-magenta: #ff4fd8;
+  --brand-cyan: #4de8e8;
+  --brand-purple: #9b5cff;
+  --brand-coral: #ff5c5c;
+
+  /* Typography */
+  --font-ui: "Inter", "Segoe UI", system-ui, sans-serif;
+  --type-scale: 1.1;
+  --type-display-size: calc(20px * var(--type-scale));
+  --type-display-weight: 700;
+  --type-heading-size: calc(15px * var(--type-scale));
+  --type-heading-weight: 600;
+  --type-label-size: calc(11px * var(--type-scale));
+  --type-label-weight: 600;
+  --type-label-tracking: 0.06em;
+  --type-body-size: calc(13px * var(--type-scale));
+  --type-small-size: calc(11px * var(--type-scale));
+
+  /* Spacing, radii, elevation */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --radius-input: 4px;
+  --radius-panel: 6px;
+  --shadow-popover: 0 8px 24px rgb(0 0 0 / 0.5); /* the flyout ONLY */
+
+  /* Site metrics */
+  --row-height: 28px; /* setmaster --tree-row-height */
+  --drawer-width: 280px;
+  --drawer-rail: 48px;
+  --content-gutter: var(--space-8);
+  --category-header-height: 88px; /* sticky header; drives scroll-margin-top */
+  --motion-fast: 150ms;
+}
+
+/* ==== Base ==== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg-app);
+}
+
+body {
+  /* Space the drawer occupies at the right edge; .content pads by this. */
+  --drawer-offset: var(--drawer-width);
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg-app);
+  color: var(--text-primary);
+  font-family: var(--font-ui);
+  font-size: var(--type-body-size);
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+}
+
+body:has(.drawer[data-state="collapsed"]) {
+  --drawer-offset: var(--drawer-rail);
+}
+
+h1,
+h2,
+h3,
+p,
+figure {
+  margin: 0;
+}
+
+a {
+  color: var(--accent-blue);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* Focus visibility: inset blue ring, no layout shift. */
+:focus-visible {
+  outline: 2px solid var(--accent-blue);
+  outline-offset: -2px;
+}
+
+/* Thin dark scrollbars. */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #333 transparent;
+}
+
+/* NI label style — counts, plugin labels, drawer categories. */
+.toc__count,
+.category-header__count,
+.plugin__label,
+.drawer__category-link {
+  font-size: var(--type-label-size);
+  font-weight: var(--type-label-weight);
+  letter-spacing: var(--type-label-tracking);
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+/* ==== Content pane ==== */
+.content {
+  min-height: 100vh;
+  padding: var(--space-8) calc(var(--content-gutter) + var(--drawer-offset))
+    var(--space-12) var(--content-gutter);
+}
+
+.page--category .content {
+  padding-top: 0;
+}
+
+/* ==== Home: hero ==== */
+.hero {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto auto;
+  column-gap: var(--space-4);
+  row-gap: var(--space-1);
+  align-items: center;
+  padding: var(--space-6) 0 var(--space-8);
+  margin-bottom: var(--space-8);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.hero__mark {
+  grid-row: 1 / span 2;
+  width: 56px;
+  height: auto;
+}
+
+.hero__title {
+  align-self: end;
+  font-size: calc(26px * var(--type-scale));
+  font-weight: var(--type-display-weight);
+  letter-spacing: 0.01em;
+  line-height: 1.15;
+}
+
+.hero__subtitle {
+  align-self: start;
+  color: var(--text-secondary);
+}
+
+/* ==== Home: table of contents ==== */
+.toc {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--space-4);
+  max-width: 1600px;
+}
+
+.toc__card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  background: var(--bg-panel);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-panel);
+  color: var(--text-primary);
+  text-decoration: none;
+}
+.toc__card:hover {
+  background: var(--bg-row-hover);
+  text-decoration: none;
+}
+
+.toc__name {
+  font-size: var(--type-heading-size);
+  font-weight: var(--type-heading-weight);
+  color: var(--brand-purple);
+}
+
+.toc__blurb {
+  flex: 1 1 auto;
+  color: var(--text-secondary);
+}
+
+.toc__thumbs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+}
+
+.toc__thumb {
+  width: 100%;
+  height: 72px;
+  object-fit: cover;
+  object-position: top left;
+  border-radius: var(--radius-input);
+  overflow: hidden;
+  background: var(--bg-row);
+}
+
+/* ==== Category page ==== */
+.category-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  align-content: center;
+  column-gap: var(--space-3);
+  row-gap: var(--space-1);
+  min-height: var(--category-header-height);
+  /* Bleed to the gutters so scrolled content never peeks around the edges. */
+  margin: 0 calc(-1 * var(--content-gutter));
+  padding: var(--space-4) var(--content-gutter);
+  background: var(--bg-app);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.category-header__title {
+  font-size: var(--type-display-size);
+  font-weight: var(--type-display-weight);
+}
+
+.category-header__blurb {
+  flex: 1 0 100%;
+  color: var(--text-secondary);
+}
+
+.plugin {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: var(--space-8);
+  align-items: start;
+  max-width: 1600px;
+  margin: 0 calc(-1 * var(--space-4));
+  padding: var(--space-8) var(--space-4);
+  border-bottom: 1px solid var(--border-subtle);
+  scroll-margin-top: var(--category-header-height);
+}
+.plugin:last-child {
+  border-bottom: none;
+}
+
+.plugin:target {
+  background: rgb(61 123 253 / 0.06);
+  box-shadow: inset 3px 0 0 var(--accent-blue);
+}
+
+.plugin__figure {
+  min-width: 0;
+}
+
+.plugin__image {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-panel);
+  background: var(--bg-panel);
+}
+
+.plugin__details {
+  min-width: 0;
+}
+
+.plugin__name {
+  font-size: calc(18px * var(--type-scale));
+  font-weight: var(--type-heading-weight);
+  line-height: 1.25;
+  color: var(--brand-purple);
+}
+
+.plugin__maker {
+  margin-top: var(--space-1);
+  color: var(--text-secondary);
+}
+
+.plugin__label {
+  margin-top: var(--space-6);
+  margin-bottom: var(--space-2);
+}
+
+.plugin__list {
+  margin: 0;
+  padding-left: 1.2em;
+  color: var(--text-primary);
+  font-size: var(--type-body-size);
+  line-height: 1.35;
+}
+.plugin__list li + li {
+  margin-top: var(--space-1);
+}
+.plugin__list li::marker {
+  color: var(--text-muted);
+}
+
+@media (max-width: 900px) {
+  :root {
+    --content-gutter: var(--space-4);
+    --category-header-height: 112px;
+  }
+  .plugin {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+}
+
+/* ==== Drawer (right edge) ==== */
+.drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  width: var(--drawer-width);
+  background: var(--bg-panel);
+  border-left: 1px solid var(--border-subtle);
+  user-select: none;
+  /* overflow stays visible so the flyout can escape to the left. */
+}
+
+.drawer[data-state="collapsed"] {
+  width: var(--drawer-rail);
+}
+
+.drawer__toggle {
+  flex: 0 0 auto;
+  width: 28px;
+  height: 28px;
+  margin: var(--space-2) var(--space-2) var(--space-1);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: none;
+  border-radius: var(--radius-input);
+  background: none;
+  color: var(--text-secondary);
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+}
+.drawer__toggle:hover {
+  background: var(--bg-row-hover);
+  color: var(--text-primary);
+}
+/* The glyph points right (collapse toward the edge) while open; the whole
+   button flips 180deg when collapsed. Fallback glyph if the button is empty. */
+.drawer__toggle:empty::before {
+  content: "\203A";
+}
+.drawer__toggle svg {
+  width: 16px;
+  height: 16px;
+}
+.drawer[data-state="collapsed"] .drawer__toggle {
+  margin-inline: auto;
+  transform: rotate(180deg);
+}
+
+.drawer__nav {
+  flex: 1 1 auto;
+  min-height: 0;
+}
+.drawer[data-state="collapsed"] .drawer__nav {
+  display: none;
+}
+
+.drawer__home {
+  display: flex;
+  align-items: center;
+  height: var(--row-height);
+  padding: 0 var(--space-3);
+  color: var(--text-primary);
+  font-size: var(--type-body-size);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.drawer__home:hover {
+  background: var(--bg-row-hover);
+  text-decoration: none;
+}
+
+.drawer__categories {
+  list-style: none;
+  margin: var(--space-1) 0 0;
+  padding: var(--space-1) 0;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.drawer__category {
+  position: relative;
+}
+
+.drawer__category-link {
+  display: block;
+  height: var(--row-height);
+  line-height: var(--row-height);
+  padding: 0 var(--space-3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-decoration: none;
+}
+.drawer__category-link:hover {
+  text-decoration: none;
+}
+.drawer__category:hover > .drawer__category-link,
+.drawer__category:focus-within > .drawer__category-link {
+  background: var(--bg-row-hover);
+  color: var(--text-primary);
+}
+.drawer__category--current > .drawer__category-link,
+.drawer__category--current:hover > .drawer__category-link,
+.drawer__category--current:focus-within > .drawer__category-link {
+  background: var(--bg-selected);
+  color: var(--text-primary);
+}
+
+/* Flyout: CSS only. Opens to the LEFT of the drawer, flush against the row
+   (1px overlap) so the pointer can travel into it without it closing. */
+.drawer__flyout {
+  display: none;
+  position: absolute;
+  top: 0;
+  right: 100%;
+  z-index: 110;
+  min-width: 240px;
+  max-width: 360px;
+  max-height: 70vh;
+  overflow-y: auto;
+  margin: 0 -1px 0 0;
+  padding: var(--space-1) 0;
+  list-style: none;
+  background: var(--bg-popover);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-panel);
+  box-shadow: var(--shadow-popover);
+}
+.drawer__category:hover > .drawer__flyout,
+.drawer__category:focus-within > .drawer__flyout {
+  display: block;
+}
+
+.drawer__plugin-link {
+  display: block;
+  height: var(--row-height);
+  line-height: var(--row-height);
+  padding: 0 var(--space-3);
+  color: var(--text-primary);
+  font-size: var(--type-body-size);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-decoration: none;
+}
+.drawer__plugin-link:hover {
+  background: var(--bg-row-hover);
+  text-decoration: none;
+}
+
+/* ==== Motion (only when the user allows it) ==== */
+@media (prefers-reduced-motion: no-preference) {
+  .drawer {
+    transition: width var(--motion-fast) ease;
+  }
+  .content {
+    transition: padding-right var(--motion-fast) ease;
+  }
+  .drawer__toggle {
+    transition: transform var(--motion-fast) ease;
+  }
+  .toc__card {
+    transition: background-color var(--motion-fast) ease;
+  }
+}
