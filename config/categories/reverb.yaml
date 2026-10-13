@@ -1,13 +1,14 @@
 name: Reverb
 blurb: Space and depth — from tight rooms to huge, modulated tails.
 plugins:
-  - name: Dawn Alchemy Reverb
-    maker: ""
+  - name: Wave Alchemy Dawn
+    maker: Wave Alchemy
     image: Dawn Alchemy Reverb .png
     tech:
-      - Algorithmic reverb
-      - Modulation for movement in the tail
-      - Creative, atmospheric character
+      - EMT 250 digital-reverb recreation
+      - Space mode for extended, modulated tails
+      - Mid/side EQ on the reverb return
+      - Vintage, grainy early-digital character
     uses:
       - Pads and synths — lush space
       - Ambient and transition FX

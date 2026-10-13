@@ -36,12 +36,12 @@ plugins:
       - Sound design for electronic production
       - Mix-bus subtle tape colour
   - name: The Oven Mastering Amp
-    maker: ""
+    maker: Brainworx (Plugin Alliance) / Hendyamps & Maor Appelbaum
     image: The Oven Mastering Amp.png
     tech:
-      - Mastering saturator / amplifier colour box
-      - Harmonic drive and tone shaping
-      - Gentle, analogue-style warmth
+      - Multiband odd-order harmonic saturator (Hendyamps hardware model)
+      - Per-band drive and tone shaping
+      - Dense, analogue-style mastering colour
     uses:
       - Mastering — add density and warmth
       - Mix-bus colour

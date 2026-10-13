@@ -399,11 +399,11 @@ plugins:
       - Lo-fi and indie chords
       - Bluesy comping
       - Live keys with bark and tremolo
-  - name: EKS Kick Synth
-    maker: ""
+  - name: Synapse Audio EKS Pro
+    maker: Synapse Audio
     image: EKS Kick Synth.png
     tech:
-      - Kick drum synthesizer
+      - Kick drum synthesizer with 8 synthesis models
       - Pitch envelope for body and punch
       - Click/attack and body layers
     uses:

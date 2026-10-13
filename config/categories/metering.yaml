@@ -12,16 +12,16 @@ plugins:
       - Masking checks between tracks
       - Reference-track tonal comparison
       - Low-end balance in dance mixes
-  - name: DP Meter
-    maker: ""
+  - name: Blue Cat DP Meter Pro
+    maker: Blue Cat Audio
     image: DP Meter.png
     tech:
-      - Level and loudness meter
-      - Peak, RMS and loudness readouts
+      - Peak / RMS level meter (not an EBU R128 loudness meter)
+      - Crest-factor readout for dynamic range
       - Lightweight, always-on insert
     uses:
       - Gain staging
-      - Loudness targeting on the master
+      - Checking peak-to-RMS density on the master
       - Quick level sanity checks
   - name: Youlean Loudness Meter
     maker: Youlean
