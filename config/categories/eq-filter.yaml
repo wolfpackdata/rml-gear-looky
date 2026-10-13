@@ -107,3 +107,16 @@ plugins:
       - Add air and sheen on top
       - Mix-bus and mastering warmth
       - Vocal — smooth presence
+  - name: Brainworx bx_digital V3 Mix
+    maker: Brainworx
+    image: bx_digital_v3_mix.jpg
+    tech:
+      - 5-band stereo mix EQ (shelf/bell on LF and HF) with HPF/LPF
+      - Dynamic EQ band with solo and fast/post options
+      - Bass Shift and Presence Shift tilt controls
+      - Proportional Q and Auto-Listen for hunting frequencies
+    uses:
+      - Mix-bus and stem tonal shaping
+      - De-ess or tame harsh resonances with the dynamic band
+      - Quick low-end / presence balance with the shifters
+      - Notching ringing frequencies on individual tracks
