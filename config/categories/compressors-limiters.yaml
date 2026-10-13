@@ -84,7 +84,7 @@ plugins:
       - Parallel drum excitement (low depth)
       - Sound design — instant energy
   - name: SSL Bus Compressor
-    maker: ""
+    maker: Solid State Logic
     image: SSL Bus Comprerssor.png
     tech:
       - VCA bus compressor, 2/4/10 ratio, auto-release

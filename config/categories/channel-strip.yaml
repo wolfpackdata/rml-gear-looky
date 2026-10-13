@@ -15,7 +15,7 @@ plugins:
       - Add console weight across a mix
       - Live keys — quick EQ + dynamics on one insert
   - name: SSL Channel Strip
-    maker: ""
+    maker: Solid State Logic
     image: SSL Channel Strip.png
     tech:
       - SSL 4000-series style console channel
