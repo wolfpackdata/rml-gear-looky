@@ -27,3 +27,16 @@ plugins:
       - Vocal — cut-through presence
       - Fast all-in-one channel processing
       - Dance mixes — tight, forward elements
+  - name: Metric Halo ChannelStrip 4
+    maker: Metric Halo
+    image: metric halo channel strip.png
+    tech:
+      - Gate/expander, compressor, 6-band parametric EQ and limiter in one strip
+      - Clean, transparent digital processing — no console colour
+      - Sidechain EQ on both gate and compressor
+      - Live gate, compressor and EQ transfer-curve displays
+    uses:
+      - Drum submixes — gate, shape and tame in one insert
+      - Surgical tonal correction on any track
+      - Tracking and mix templates — fast, low-CPU channel processing
+      - Dialog and podcast cleanup
